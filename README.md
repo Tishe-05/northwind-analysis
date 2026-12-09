@@ -4,7 +4,7 @@
 > *Example: "Analyzed 2 years of Northwind orders to find that 20% of customers drive 65% of revenue, and recommended a retention program for them."*
 
 **Tools:** SQL · Excel · Python (pandas) · Tableau
-**Dataset:** [Northwind Traders sample database](https://github.com/microsoft/sql-server-samples/tree/master/samples/databases/northwind-pubs). It tracks a fictional food distributor's orders, customers, products, employees, and suppliers.
+**Dataset:** Northwind Traders global sales data, 2021–2025: 21,923 order lines across 8,045 orders for a fictional specialty-food distributor, including shipping, discount, and unit-cost fields. See the [data dictionary](data/README.md).
 
 ---
 

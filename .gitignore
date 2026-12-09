@@ -16,3 +16,8 @@ desktop.ini
 
 # Excel temporary lock files
 ~$*
+
+# Data files stay local (course material - not for public posting)
+data/*
+!data/README.md
+!data/.gitkeep
