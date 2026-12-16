@@ -7,6 +7,8 @@
 
 ![Excel dashboard](images/dashboard.png)
 
+📊 **[Download the Excel workbook](analysis/northwind_analysis.xlsx)**: dashboard, key findings, one tab per SQL query, and the SQL itself.
+
 ---
 
 ## 1. Business Problem
@@ -125,6 +127,7 @@ python scripts/build_analysis.py    # runs sql/00-14 -> analysis/northwind_analy
 northwind-analysis/
 ├── data/          # Data dictionary (raw data kept local, not committed)
 ├── sql/           # 15 SQL files: 00 builds the enriched view, 01-14 each answer one question
+├── analysis/      # northwind_analysis.xlsx: dashboard + one tab per query (summary tables only)
 ├── scripts/       # Python: load Excel into SQLite; run queries and build the Excel workbook
 ├── images/        # Dashboard screenshot used in this README
 └── README.md
