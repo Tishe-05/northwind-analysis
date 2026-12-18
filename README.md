@@ -135,5 +135,5 @@ northwind-analysis/
 
 ## About Me
 
-**Tishe**, Computer Information Systems student at Arizona State University (W. P. Carey School of Business), working toward product management and business systems analyst roles.
-[LinkedIn](#) · [Other projects](https://github.com/Tishe-05)
+**Tishe**, Information Technology student at Arizona State University (Ira A. Fulton Schools of Engineering), working toward product management and business systems analyst roles.
+[LinkedIn](https://www.linkedin.com/in/oluwatishe-subair-23727b337) · [Other projects](https://github.com/Tishe-05)
